@@ -1,0 +1,10 @@
+[
+    {"name": "سماعة Tws M90 Pro", "info" : "سماعة صوتها نقي و بطاريتها كبيرة", "price": 200, "img": "./Assets/Img/1.png"},
+    {"name": "ساعة سمارت", "info" : "توصيل بالهاتف سريع و ألعاب ممتعة", "price": 250, "img": "./Assets/Img/2.png"},
+    {"name": "سماعة Tws U511i", "info" : "سماعة صوتها أستريو و صوت مايك واضح", "price": 275, "img": "./Assets/Img/3.png"},
+    {"name": "صب SODA", "info" : "صب صوته عالي و حجمة صغير", "price": 300, "img": "./Assets/Img/4.png"},
+    {"name": "سماعة Earldom", "info" : "سماعة جميلة كناسبة للرياضة و صوت مايك حلو", "price": 225, "img": "./Assets/Img/5.png"},
+    {"name": "لابتوب hp", "info" : "شاشة كبيرة و نظام ويندز 11 pro", "price": 15000, "img": "./Assets/Img/6.png"},
+    {"name": "ساعة DT NQ1", "info" : "ساعة مريحة لليد و صوتها واضح و مايك كويس", "price": 500, "img": "./Assets/Img/7.png"},
+    {"name": "ساعة T800 Ultra", "info" : "ساعة أنيقة صوت مايك جيد توصيل سريع بالهاتف", "price": 350, "img": "./Assets/Img/8.png"}
+]

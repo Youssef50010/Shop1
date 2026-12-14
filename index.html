@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل تلفونات</title>
+    <script src="./Assets/Js/Tailwind.js"></script>
+    <style type="text/tailwindcss">
+        body {
+            @apply bg-[#131313] w-full min-h-[100dvh] h-auto p-0 m-0;
+        }
+        header {
+            @apply z-10 mb-[5dvh] w-full h-[10dvh] xl:h-[20dvh] rounded-b-[20px] shadow-[0px_1px_20px_#eee] flex justify-center items-center;
+            background: linear-gradient(45deg, #0080ef, #984aff);
+        }
+        header span {
+            @apply text-yellow-400 text-3xl sm:text-4xl md:text-6xl xl:text-8xl font-extrabold;
+            animation: skew 4s ease-in-out infinite;
+        }
+        main {
+            @apply mb-[12dvh] xl:mb-[15dvh] w-full h-auto flex flex-col justify-start items-center;
+        }
+        main input {
+            @apply w-[80%] min-h-[4dvh] h-auto px-4 py-2 rounded-[25px] shadow-[0px_0px_20px_#eee] bg-[#333] text-white placeholder:text-white text-base sm:text-3xl xl:text-4xl transition-all duration-1000 ease-in-out;
+        }
+        #sec {
+            @apply my-[5dvh] xl:my-[6dvh] w-full h-auto grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4 xl:gap-6 px-[3%];
+        }
+        #sec section {
+            background: linear-gradient(135deg, #0080ef, #984aff);
+            border : none;
+            @apply p-1 w-[100%] h-[100%] border border-white rounded-[25px] flex justify-center items-center;
+        }
+        #sec section section {
+            @apply my-1 w-[100%] h-full flex flex-col justify-start items-center;
+            background : #1e1e1e;
+            border : 1px solid #eee;
+        }
+        #sec section section section {
+            @apply h-[50%] flex flex-col justify-center items-center;
+        }
+        footer {
+            @apply fixed z-10 bottom-0 bg-yellow-400/50 w-full h-[5dvh] xl:h-[10dvh] rounded-t-[20px] flex justify-center items-center;
+        }
+        footer span {
+            @apply text-gray-300 text-xl sm:text-2xl md:text-4xl xl:text-6xl;
+        }
+        @keyframes skew {
+            0%, 100% {
+                color: #fdc700ff;
+                transform: skewX(15deg);
+            }
+            50% {
+                color: #05df72ff;
+                transform: skewX(-15deg);
+            }
+        }
+        .img {
+            @apply w-[100%] h-[50%] sm:mb-[10%] rounded-[25px];
+        }
+        .name {
+            @apply text-[#fff] font-medium text-base sm:text-3xl sm:mt-[5%] md:text-4xl;
+        }
+        .info {
+            @apply text-gray-400 text-xs sm:text-xl sm:my-[5%] md:text-2xl xl:text-3xl font-mono;
+        }
+        .price {
+            @apply text-yellow-400 font-bold sm:text-2xl md:text-3xl xl:text-4xl;
+        }
+        .add {
+            background: linear-gradient(135deg, #0080ef, #984aff);
+            @apply text-base sm:text-2xl sm:mt-[15%] md:text-3xl xl:text-3xl m-2 py-1 sm:py-2 px-6 sm:px-8 text-[#fff] rounded-[25px] hover:border-[1px] hover:border-green-500 transition-all duration-500 ease-in-out;
+        }
+        .buy {
+            background: linear-gradient(135deg, #00FF7F, #25D366);
+            @apply w-[60%] py-2 rounded-[25px] shadow-[0px_0px_20px_#eee] text-base sm:text-xl md:text-2xl xl:text-4xl transition-all duration-700 ease-in-out;
+        }
+        #dialog {
+            display: none;
+        }
+        #dialog.on {
+            display: flex;
+            @apply inset-0 z-[9999] w-full h-screen bg-[#000]/25 backdrop:blur-md fixed justify-center items-center;
+        }
+        #dialog > section {
+            background: linear-gradient(135deg, #0080ef, #984aff);
+            border : none;
+            @apply border border-white rounded-[25px] flex justify-center items-center;
+        }
+        #dialog section section {
+            @apply my-1 w-[96%] h-[30dvh] flex flex-col justify-start items-center rounded-[25px];
+            background : #1e1e1e;
+            border : 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span>مـحـل تـلـفـونـات</span>
+    </header>
+    <main id="main">
+        <input id="search" type="text" placeholder="أكتب أسم المنتج">
+        <section id="dialog"></section>
+        <section id="sec"></section>
+        <button id="buy" class="buy">شراء عدد 0 منتجات</button>
+    </main>
+    <footer>
+        <span>جميع الحقوق محفوظة &copy</span>
+    </footer>
+    <script src="./Assets/Js/Answer.js"></script>
+    <script src="./Assets/Js/sweetalert2.all.min.js"></script>
+    <script src="./Assets/Js/script.js"></script>
+</body>
+</html>
